@@ -1,0 +1,164 @@
+/* ====== RESET ====== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ====== HEADER ====== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: rgba(25, 53, 225, 0.9);         
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.logo-center img { height: 60px; cursor: pointer; }
+
+
+/* Vị trí trái – phải – giữa */
+.nav-left,
+.nav-right {
+  display: flex;
+  gap: 20px;
+}
+
+/* Logo trung tâm */
+.logo-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo-center img {
+  height: 60px;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+.logo-center img:hover {
+  transform: scale(1.1);
+}
+
+/* Liên kết trong header */
+header a {
+  position: relative;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+/* Hiệu ứng gạch chân hover */
+header a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  width: 100%;
+  height: 2px;
+  background-color: #ffffff;
+  transition: transform 0.3s ease;
+}
+header a:hover {
+  color: #ffffff;
+}
+header a:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: #1935E1;
+  color: #fff8f0;
+  padding: 40px 10%;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: center;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+}
+
+.footer-section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #ffb6c1;
+}
+
+.footer-section p,
+.footer-section a {
+  font-size: 0.95rem;
+  color: #fff8f0;
+  text-decoration: none;
+}
+.footer-section a:hover {
+  opacity: 0.8;
+}
+
+footer hr {
+  border: none;
+  height: 2px;
+  width: 80%;
+  margin: 25px auto;
+  background: linear-gradient(to right, #ffe2e6, #ffe7eb, #ffd1dc);
+  border-radius: 10px;
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+  .nav-left {
+    margin-bottom: 10px;
+  }
+  .nav-left,
+  .nav-right {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .footer-container {
+    flex-direction: column;
+  }
+}
+
+/* Thêm vào layout.css, ngay sau phần body hiện có */
+html, body { height: 100%; }
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1; } 
+/* Thêm vào cuối ../Common/layout.css */
+#header{
+  width: 100%;
+  height: 80px !important;   /* ép cao */
+  min-height: 100px;          /* dự phòng */
+}

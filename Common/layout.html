@@ -1,0 +1,40 @@
+<!-- layout.html -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="layout.css" />
+    <!-- Giữ nguyên: file này chỉ là template; CSS sẽ link từ mỗi trang -->
+  </head>
+  <body>
+    <header id="header">
+      <div class="nav-left">
+        <a href="../Homepage/ck.html" data-transition>Trang chủ</a>
+        <a href="../Blog/Blog.html" data-transition>Blog</a>
+        <a href="../Booking/Booking.html" data-transition>Đặt lịch</a>
+        <a href="../Product/Product.html" data-transition>Sản phẩm</a>
+      </div>
+
+      <div class="logo-center">
+        <img src="../images/nail logo-01.png" alt="Logo" onclick="goHome()">
+      </div>
+
+      <div class="nav-right">
+        <a href="../contact/contact.html" data-transition>Liên hệ</a>
+        <a href="../Login/Login.html" data-transition data-auth="login">Đăng nhập</a>
+        <a href="../PersonalPage/PersonalPage.html" data-transition>Tài khoản</a>
+        <a href="../Cart/cart.html" data-transition>Giỏ hàng</a>
+      </div>
+    </header>
+
+    <footer id="footer">
+      <div class="footer-container">
+        <div class="footer-section"><h3>Hệ thống chi nhánh</h3><p>📍 12 Nguyễn Huệ, Quận 1, TP.HCM</p><p>📍 25 Lý Thường Kiệt, Hà Nội</p><p>📍 08 Bạch Đằng, Đà Nẵng</p></div>
+        <div class="footer-section"><h3>Liên hệ</h3><p>📞 Hotline: <strong>0909 888 777</strong></p><p>📧 Email: <a href="mailto:contact@nailistas.vn">contact@nailistas.vn</a></p></div>
+        <div class="footer-section"><h3>Chính sách</h3><p><a href="#">Chính sách bảo mật</a></p><p><a href="#">Điều khoản dịch vụ</a></p></div>
+      </div>
+      <hr>
+      <p>&copy; Nailistas Việt Nam</p>
+    </footer>
+  </body>
+  <script src="layout.js"></script>
+</html>
